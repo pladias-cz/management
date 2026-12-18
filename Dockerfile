@@ -1,4 +1,4 @@
-FROM ghcr.io/biodiversity-cz/php-fpm-noroot-socket:main@sha256:ff81e43a5f926ae7fe4b939e0890a77c3c06e1d9f3c9795f55267efeb8cf9059
+FROM ghcr.io/biodiversity-cz/php-fpm-noroot-socket:main@sha256:c57c1c3e9a8eda35d694d29279ff72a61634cec38ed7d1663acf97903543bd58
 
 MAINTAINER Petr Novotný <krkabol@gmail.com>
 
